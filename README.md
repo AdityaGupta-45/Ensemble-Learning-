@@ -88,16 +88,6 @@ A Scikit-learn Pipeline was developed by combining:
 
 This pipeline performs feature scaling and classification in a single workflow.
 
-## Repository Structure
-
-```text
-AI-ML-Task-5/
-│
-├── AI_ML_Task5_Ensemble_Learning.ipynb
-│
-└── README.md
-```
-
 ## Key Learnings
 
 Through this project, I gained practical experience in:
